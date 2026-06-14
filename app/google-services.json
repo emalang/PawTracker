@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1007689208446",
+    "project_id": "pawtracker-d6370",
+    "storage_bucket": "pawtracker-d6370.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007689208446:android:15666ecaf48d6f3a547e2f",
+        "android_client_info": {
+          "package_name": "com.example.pawtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoD4cg-OBkvMYWWiKrKvjzc-DhGe4x2LQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
